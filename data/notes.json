@@ -1,9 +1,9 @@
 {
   "notes": {
     "dd25dbb7-ff78-4f75-8978-eecf98955d16@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 9-1 and lead the NFC West, while the Seahawks are 6-4 and sitting second in the division. A win would push San Francisco closer to locking up the division and a high playoff seed, while a loss would let Seattle close the gap in this head-to-head tiebreaker. It is not a must-win yet, but every division game now shapes playoff seeding.",
-      "know": "Division games count extra because they decide tiebreakers for who wins the NFC West, which guarantees a playoff spot. Watch QB Brock Purdy, who is dealing with an ankle injury and is questionable, since backup play would change San Francisco's offense. Also watch RB Christian McCaffrey, the 49ers' workhorse runner and receiver who drives their offense when healthy.",
-      "generatedAt": "2026-11-26T22:27:47.320Z",
+      "why": "The 49ers are 9-1 and lead the NFC West, while Seattle sits behind at 6-4. A 49ers win would extend their division lead and give them a season sweep of the Seahawks, a big tiebreaker edge later. A loss would not be disastrous this early, but it would let Seattle close the gap in a division race that is still very much alive.",
+      "know": "With seven games left, no single result clinches or ends anyone's season yet, so watch the division standings and head to head record build over time. Keep an eye on Christian McCaffrey, San Francisco's do everything running back who runs and catches passes, and Jaxon Smith-Njigba, Seattle's receiver who had eight catches for 171 yards and a touchdown last week.",
+      "generatedAt": "2026-11-28T21:03:40.935Z",
       "factsHash": "376d25046e8fcaeb",
       "model": "claude-sonnet-5"
     },
@@ -13,8 +13,15 @@
       "generatedAt": "2026-11-27T22:08:12.559Z",
       "factsHash": "744f9538ad9a5868",
       "model": "claude-sonnet-5"
+    },
+    "1ff58a32-3481-47fd-906e-e2bb2cdf92f4@niners.calendar-feeds.jbone707.github.io": {
+      "why": "The 49ers are 9-1, 1st in NFC West, one of the better records in the league right now. The Giants, more surprisingly, are 6-3-1 and increasing their lead atop the NFC East in their first season under head coach John Harbaugh. This late in the year no single game ends or locks up anyone's season, but a win keeps San Francisco's push for a top playoff seed rolling, while a loss would be a rare stumble against a team still proving itself against good competition.",
+      "know": "A team's record (wins-losses-ties) decides standings, and better records earn higher playoff seeds, which can mean more home games later. Watch 49ers quarterback Brock Purdy running Kyle Shanahan's offense, and Giants rookie linebacker Abdul Carter, the Penn State linebacker New York took with the third pick in the 2025 draft, now a key piece of their defense.",
+      "generatedAt": "2026-11-28T21:03:40.935Z",
+      "factsHash": "56831f00d6d52bc2",
+      "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-11-27T22:08:12.559Z",
+  "lastWrittenAt": "2026-11-28T21:03:40.935Z",
   "lastError": null
 }
