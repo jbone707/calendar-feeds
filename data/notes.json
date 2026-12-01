@@ -1,17 +1,10 @@
 {
   "notes": {
-    "dd25dbb7-ff78-4f75-8978-eecf98955d16@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 9-1 and firmly in first place in the NFC West, while Seattle is 6-4 and sits third. A win keeps San Francisco in control of the division and pushes them toward a stronger playoff seed, though it is too early for this single game to clinch or eliminate anyone. Quarterback Brock Purdy is out with an ankle injury, so backup Mac Jones gets the start, adding extra intrigue.",
-      "know": "Watch George Kittle, the 49ers tight end who has been one of Mac Jones's top targets this year. Division games count extra because the two teams share the NFC West, and the division winner automatically gets a playoff spot. A playoff spot means a chance to compete for the championship after the regular season ends.",
-      "generatedAt": "2026-11-29T21:23:49.917Z",
-      "factsHash": "376d25046e8fcaeb",
-      "model": "claude-sonnet-5"
-    },
     "63f1c81c-8b2d-484c-a00c-3fddacb6b4f1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Israel Adesanya, a two-time former middleweight champion, aims to snap a four-fight losing streak against Shara Magomedov, a hard-hitting rising contender who has called him out for years. In the co-main, Ian Machado Garry, fresh off a welterweight title loss, faces ex-Bellator champion Yaroslav Amosov in a risky test that could restart his climb back toward a title shot.",
-      "know": "UFC rankings run from champion down to number 15 in each weight class; beating a ranked opponent usually moves a fighter closer to a title shot. A Fight Night card has no title bout, often spotlighting rising prospects. Garry recently lost to lightweight-turned-welterweight champion Islam Makhachev, while Amosov was a feared Bellator champion before joining the UFC.",
-      "generatedAt": "2026-11-27T22:08:12.559Z",
-      "factsHash": "744f9538ad9a5868",
+      "why": "Former two-time champ Israel Adesanya, on a four-fight skid after a TKO loss to Joe Pyfer, tries to rebound against surging Shara Magomedov, who has won back to back over Michel Pereira and Marc-Andre Barriault. Co-main sees #1 contender Ian Machado Garry, fresh off a title loss to Islam Makhachev, test himself against unbeaten veteran Yaroslav Amosov, a former Bellator champion on a hot streak since joining the UFC.",
+      "know": "UFC ranks each division from champion down to #15; beating ranked opponents builds a case for a title shot. A TKO (technical knockout) ends a fight when a fighter can't intelligently defend himself. Fight Night cards like this one are regular weekly events without a title on the line, often used to set up future contenders.",
+      "generatedAt": "2026-12-01T03:59:42.677Z",
+      "factsHash": "de1d2ca157c3f01f",
       "model": "claude-sonnet-5"
     },
     "1ff58a32-3481-47fd-906e-e2bb2cdf92f4@niners.calendar-feeds.jbone707.github.io": {
@@ -22,6 +15,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-11-29T21:23:49.917Z",
+  "lastWrittenAt": "2026-12-01T03:59:42.677Z",
   "lastError": null
 }
