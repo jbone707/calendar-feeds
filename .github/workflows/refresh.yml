@@ -18,12 +18,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Build and deploy are separate jobs on purpose. Run in one job, deploy-pages asks for the
+  # artifact about a second after the upload finishes, and GitHub's artifact index is sometimes
+  # not caught up yet: "No artifacts named github-pages were found", three times in the eight days
+  # to 2026-12-01. The job hand-off puts enough time in between.
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    outputs:
+      refresh_outcome: ${{ steps.refresh.outcome }}
     env:
       TZ: UTC
     steps:
@@ -59,11 +62,20 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
+  deploy:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
 
       - name: Fail the run if the refresh failed
-        if: steps.refresh.outcome == 'failure'
+        if: needs.refresh.outputs.refresh_outcome == 'failure'
         run: |
           echo "Refresh failed for at least one feed; its last good calendar was republished. See the Refresh all feeds step."
           exit 1
