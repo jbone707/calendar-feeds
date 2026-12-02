@@ -529,11 +529,11 @@
       "title": "UFC Fight Night: Pyfer vs Nickal",
       "matchHint": "Pyfer vs Nickal",
       "localEventDate": "2027-02-13",
-      "startUtc": "2027-02-13T22:00:00.000Z",
+      "startUtc": "2027-02-14T01:00:00.000Z",
       "extraTimes": [
         {
           "label": "Prelims",
-          "utc": "2027-02-13T20:00:00.000Z"
+          "utc": "2027-02-13T22:00:00.000Z"
         }
       ],
       "location": "Rocket Arena, Cleveland, OH, United States",
@@ -544,9 +544,9 @@
       },
       "status": "scheduled",
       "missingStrikes": 0,
-      "sequence": 0,
+      "sequence": 1,
       "createdAt": "2026-11-15T19:24:30.989Z",
-      "lastModified": "2026-11-15T19:24:30.989Z"
+      "lastModified": "2026-12-02T11:52:01.082Z"
     },
     {
       "key": "numbered:337",
