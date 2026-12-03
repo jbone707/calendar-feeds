@@ -1098,8 +1098,8 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
-    "changedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "changedAt": "2026-12-03T15:55:57.801Z",
     "bouts": [
       {
         "segment": "main",
@@ -1147,6 +1147,24 @@
         "blueRank": null
       },
       {
+        "segment": "prelims",
+        "weightClass": "Lightweight",
+        "titleBout": false,
+        "red": "Chase Hooper",
+        "blue": "Chris Padilla",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "prelims",
+        "weightClass": "Bantamweight",
+        "titleBout": false,
+        "red": "Chris Gutierrez",
+        "blue": "Cody Haddon",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
         "segment": "early",
         "weightClass": "Women's Bantamweight",
         "titleBout": false,
@@ -1181,7 +1199,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1232,7 +1250,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1319,7 +1337,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1442,15 +1460,15 @@
     ]
   },
   "ufc.com:ufc-fight-night-december-05-2026": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
-    "changedAt": "2026-12-01T03:57:25.961Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "changedAt": "2026-12-03T15:55:57.801Z",
     "bouts": [
       {
         "segment": "main",
         "weightClass": "Middleweight",
         "titleBout": false,
         "red": "Israel Adesanya",
-        "blue": "Shara Magomedov",
+        "blue": "Roman Kopylov",
         "redRank": "#9",
         "blueRank": "#14"
       },
@@ -1574,7 +1592,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1679,7 +1697,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1694,7 +1712,7 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-02T11:52:16.158Z",
+    "fetchedAt": "2026-12-03T15:55:57.801Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": []
   }

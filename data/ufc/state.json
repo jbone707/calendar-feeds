@@ -314,8 +314,8 @@
       "aliases": [
         "ufc-fight-night-december-05-2026"
       ],
-      "title": "UFC Fight Night: Adesanya vs Magomedov",
-      "matchHint": "Adesanya vs Magomedov",
+      "title": "UFC Fight Night: Adesanya vs Kopylov",
+      "matchHint": "Adesanya vs Kopylov",
       "localEventDate": "2026-12-05",
       "startUtc": "2026-12-05T18:00:00.000Z",
       "extraTimes": [
@@ -332,9 +332,9 @@
       },
       "status": "scheduled",
       "missingStrikes": 0,
-      "sequence": 1,
+      "sequence": 2,
       "createdAt": "2026-11-09T23:01:36.387Z",
-      "lastModified": "2026-11-10T20:29:31.933Z"
+      "lastModified": "2026-12-03T15:55:42.749Z"
     },
     {
       "key": "numbered:176",
