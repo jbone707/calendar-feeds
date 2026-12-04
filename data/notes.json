@@ -1,9 +1,9 @@
 {
   "notes": {
     "63f1c81c-8b2d-484c-a00c-3fddacb6b4f1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Former two-time middleweight champ Israel Adesanya, on a four-fight losing skid, headlines against late replacement Roman Kopylov after Shara Magomedov fell ill. A win keeps Adesanya's comeback alive; Kopylov, a Russian striker on a two-game win streak, gets the biggest opportunity of his career. Co-main sees #1 welterweight Ian Garry, fresh off a title loss to Islam Makhachev, test himself against dangerous grappler and former Bellator champ Yaroslav Amosov.",
-      "know": "UFC rankings run champion then #1 to #15 per weight class; beating a ranked foe moves you up that ladder toward a title shot. A late replacement is a substitute opponent stepping in on short notice when the original fighter withdraws, as Kopylov did here. Grapplers like Amosov aim to control fights via wrestling and submissions, contrasting strikers who rely on punches and kicks.",
-      "generatedAt": "2026-12-03T15:58:13.689Z",
+      "why": "Former two-time middleweight champ Israel Adesanya fights late replacement Roman Kopylov, a hard-hitting striker, with the winner climbing toward a title shot. In the co-main, No.1 contender Ian Machado Garry, fresh off a close loss to champ Islam Makhachev, faces grappling specialist and former Bellator champion Yaroslav Amosov in a ranked welterweight clash that could set up Garry's next title run.",
+      "know": "UFC ranks contenders No.1 through 15 below the champion in each weight class; beating a higher ranked foe boosts your own standing toward a title shot. Most fights are three rounds, but main and co-main events get five rounds, giving fighters extra time to finish or to recover from a rough patch.",
+      "generatedAt": "2026-12-04T21:33:33.999Z",
       "factsHash": "ce4ff84a47582d9a",
       "model": "claude-sonnet-5"
     },
@@ -13,8 +13,15 @@
       "generatedAt": "2026-12-03T15:58:13.689Z",
       "factsHash": "56831f00d6d52bc2",
       "model": "claude-sonnet-5"
+    },
+    "b88ae29a-4074-44cc-b564-ca62766316a1@ufc.calendar-feeds.jbone707.github.io": {
+      "why": "No fight card has been confirmed yet for this numbered event, so the specific matchups and title implications cannot be verified. Numbered UFC events are typically the promotion's premium shows, often featuring a championship bout, so once announced this card is likely to carry real stakes for a division.",
+      "know": "In the UFC, \"numbered\" events like UFC 176 are reserved for flagship shows, usually headlined by a title fight, while \"Fight Night\" cards are smaller and usually title-free. Check back closer to the date for confirmed bouts and what is on the line.",
+      "generatedAt": "2026-12-04T21:33:33.999Z",
+      "factsHash": "e3ac8e31a212bc13",
+      "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-03T15:58:13.689Z",
+  "lastWrittenAt": "2026-12-04T21:33:33.999Z",
   "lastError": null
 }

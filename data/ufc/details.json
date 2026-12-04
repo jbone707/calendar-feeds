@@ -1098,8 +1098,8 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
-    "changedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
+    "changedAt": "2026-12-04T21:31:17.646Z",
     "bouts": [
       {
         "segment": "main",
@@ -1133,7 +1133,7 @@
         "weightClass": "Light Heavyweight",
         "titleBout": false,
         "red": "Damian Pinas",
-        "blue": "Baisangur Susurkaev",
+        "blue": "Chris Ewert",
         "redRank": null,
         "blueRank": null
       },
@@ -1166,21 +1166,21 @@
       },
       {
         "segment": "early",
-        "weightClass": "Women's Bantamweight",
-        "titleBout": false,
-        "red": "Jacqueline Cavalcanti",
-        "blue": "Michelle Montague",
-        "redRank": "#9",
-        "blueRank": "#11"
-      },
-      {
-        "segment": "early",
         "weightClass": "Light Heavyweight",
         "titleBout": false,
         "red": "Quentin Pasley",
         "blue": "Junior Tafa",
         "redRank": null,
         "blueRank": null
+      },
+      {
+        "segment": "early",
+        "weightClass": "Women's Bantamweight",
+        "titleBout": false,
+        "red": "Jacqueline Cavalcanti",
+        "blue": "Michelle Montague",
+        "redRank": "#9",
+        "blueRank": "#11"
       },
       {
         "segment": "early",
@@ -1199,7 +1199,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1250,7 +1250,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1337,7 +1337,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1460,7 +1460,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-december-05-2026": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-12-03T15:55:57.801Z",
     "bouts": [
       {
@@ -1592,7 +1592,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1697,7 +1697,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1712,7 +1712,7 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-03T15:55:57.801Z",
+    "fetchedAt": "2026-12-04T21:31:17.646Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": []
   }
