@@ -8,9 +8,9 @@
       "model": "claude-sonnet-5"
     },
     "1ff58a32-3481-47fd-906e-e2bb2cdf92f4@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 10-1 and lead the NFC West by a wide margin, riding a four-game win streak after beating Seattle. The Giants have surprised everyone at 7-3-1 atop the NFC East under new coach John Harbaugh, so this is a real measuring-stick game between two of the better teams in the conference, even though neither side can clinch or be eliminated from the playoff race this week.",
-      "know": "Watch 49ers quarterback Brock Purdy, who runs Kyle Shanahan's high-powered offense, and Giants quarterback J.J. McCarthy, recently acquired from Minnesota after starter Jaxson Dart suffered a season-ending knee injury. In football, a team \"clinches\" a playoff spot or division title once results make it mathematically guaranteed, something neither team can do just yet this week.",
-      "generatedAt": "2026-12-03T15:58:13.689Z",
+      "why": "The 49ers are rolling at 10-1 and sit first in the NFC West, while the Giants are a respectable 7-3-1 fighting for their own playoff path. Nothing clinches or ends here, but a 49ers win keeps their division lead rock solid and boosts their shot at a high playoff seed, while a loss would be their first real stumble in weeks.",
+      "know": "In the NFL, \"seed\" refers to a team's playoff ranking, which affects whether they host games in the postseason. Watch quarterback Brock Purdy, who has led San Francisco's offense efficiently all year, and Giants rookie quarterback Jaxson Dart, who has been a surprising bright spot for New York this season.",
+      "generatedAt": "2026-12-05T21:22:51.982Z",
       "factsHash": "56831f00d6d52bc2",
       "model": "claude-sonnet-5"
     },
@@ -20,8 +20,15 @@
       "generatedAt": "2026-12-04T21:33:33.999Z",
       "factsHash": "e3ac8e31a212bc13",
       "model": "claude-sonnet-5"
+    },
+    "cfb4d30c-f808-4595-91b2-81079b4841ea@ufc.calendar-feeds.jbone707.github.io": {
+      "why": "Charles Oliveira, a former lightweight champion, defends his symbolic \"BMF\" title against former UFC Featherweight title challenger Diego Lopes, who is making his debut in the lightweight division. In the co-main, former two-division champion Alex Pereira makes his second heavyweight appearance against Sergei Pavlovich, the No. 2-ranked heavyweight contender, and Pereira has said a loss will end his heavyweight run.",
+      "know": "The BMF belt is a fun, unofficial title for an exciting matchup, separate from the real divisional championship. Fighters are numerically ranked within their weight class to show title contention. Pereira previously won titles at light heavyweight and middleweight before jumping up to test himself among much bigger heavyweights, something few champions ever attempt.",
+      "generatedAt": "2026-12-05T21:22:51.982Z",
+      "factsHash": "8c0529c0ed0cd045",
+      "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-04T21:33:33.999Z",
+  "lastWrittenAt": "2026-12-05T21:22:51.982Z",
   "lastError": null
 }
