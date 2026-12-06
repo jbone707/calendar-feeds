@@ -1,12 +1,5 @@
 {
   "notes": {
-    "63f1c81c-8b2d-484c-a00c-3fddacb6b4f1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Former two-time middleweight champ Israel Adesanya fights late replacement Roman Kopylov, a hard-hitting striker, with the winner climbing toward a title shot. In the co-main, No.1 contender Ian Machado Garry, fresh off a close loss to champ Islam Makhachev, faces grappling specialist and former Bellator champion Yaroslav Amosov in a ranked welterweight clash that could set up Garry's next title run.",
-      "know": "UFC ranks contenders No.1 through 15 below the champion in each weight class; beating a higher ranked foe boosts your own standing toward a title shot. Most fights are three rounds, but main and co-main events get five rounds, giving fighters extra time to finish or to recover from a rough patch.",
-      "generatedAt": "2026-12-04T21:33:33.999Z",
-      "factsHash": "ce4ff84a47582d9a",
-      "model": "claude-sonnet-5"
-    },
     "1ff58a32-3481-47fd-906e-e2bb2cdf92f4@niners.calendar-feeds.jbone707.github.io": {
       "why": "The 49ers are rolling at 10-1 and sit first in the NFC West, while the Giants are a respectable 7-3-1 fighting for their own playoff path. Nothing clinches or ends here, but a 49ers win keeps their division lead rock solid and boosts their shot at a high playoff seed, while a loss would be their first real stumble in weeks.",
       "know": "In the NFL, \"seed\" refers to a team's playoff ranking, which affects whether they host games in the postseason. Watch quarterback Brock Purdy, who has led San Francisco's offense efficiently all year, and Giants rookie quarterback Jaxson Dart, who has been a surprising bright spot for New York this season.",
@@ -27,8 +20,15 @@
       "generatedAt": "2026-12-05T21:22:51.982Z",
       "factsHash": "8c0529c0ed0cd045",
       "model": "claude-sonnet-5"
+    },
+    "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
+      "why": "The 49ers are 10-1 and lead the NFC West; the Rams are 7-4 and sit second, riding a hot streak. San Francisco already won the first meeting, so this rematch helps decide who wins the division and gets the tiebreaker edge for the playoffs. It is not a must-win yet since the 49ers have a comfortable division lead, but a loss would let the Rams close the gap fast.",
+      "know": "A division game means these teams play twice a season, and that season series can break a tie for playoff seeding later. Watch 49ers tight end George Kittle, a top target in the passing game, and Rams pass rusher Myles Garrett, who is dealing with a hamstring injury but expected to play and pressure the quarterback.",
+      "generatedAt": "2026-12-06T21:23:31.583Z",
+      "factsHash": "e43dfb4dc9b3858d",
+      "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-05T21:22:51.982Z",
+  "lastWrittenAt": "2026-12-06T21:23:31.583Z",
   "lastError": null
 }

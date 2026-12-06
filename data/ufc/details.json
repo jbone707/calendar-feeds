@@ -1098,7 +1098,7 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-12-04T21:31:17.646Z",
     "bouts": [
       {
@@ -1199,7 +1199,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1250,8 +1250,8 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
-    "changedAt": "2026-11-24T23:04:53.443Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "changedAt": "2026-12-06T21:21:30.035Z",
     "bouts": [
       {
         "segment": "card",
@@ -1300,15 +1300,6 @@
       },
       {
         "segment": "card",
-        "weightClass": "Heavyweight",
-        "titleBout": false,
-        "red": "Gable Steveson",
-        "blue": "Terrance Chatman",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "card",
         "weightClass": "Bantamweight",
         "titleBout": false,
         "red": "Serhiy Sidey",
@@ -1337,7 +1328,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1592,7 +1583,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1697,7 +1688,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1712,7 +1703,7 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-05T21:20:35.652Z",
+    "fetchedAt": "2026-12-06T21:21:30.035Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": []
   }
