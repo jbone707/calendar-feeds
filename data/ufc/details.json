@@ -1098,8 +1098,8 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
-    "changedAt": "2026-12-04T21:31:17.646Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
+    "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": [
       {
         "segment": "main",
@@ -1130,6 +1130,15 @@
       },
       {
         "segment": "main",
+        "weightClass": "Catchweight",
+        "titleBout": false,
+        "red": "King Green",
+        "blue": "Jared Gordon",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "main",
         "weightClass": "Light Heavyweight",
         "titleBout": false,
         "red": "Damian Pinas",
@@ -1138,7 +1147,7 @@
         "blueRank": null
       },
       {
-        "segment": "main",
+        "segment": "prelims",
         "weightClass": "Bantamweight",
         "titleBout": false,
         "red": "Kyler Phillips",
@@ -1165,7 +1174,7 @@
         "blueRank": null
       },
       {
-        "segment": "early",
+        "segment": "prelims",
         "weightClass": "Light Heavyweight",
         "titleBout": false,
         "red": "Quentin Pasley",
@@ -1184,6 +1193,24 @@
       },
       {
         "segment": "early",
+        "weightClass": "Featherweight",
+        "titleBout": false,
+        "red": "Malcolm Wellmaker",
+        "blue": "John Yannis",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "early",
+        "weightClass": "Women's Strawweight",
+        "titleBout": false,
+        "red": "Angela Hill",
+        "blue": "Shanelle Dyer",
+        "redRank": "#14",
+        "blueRank": null
+      },
+      {
+        "segment": "early",
         "weightClass": "Flyweight",
         "titleBout": false,
         "red": "Roque Conceicao",
@@ -1199,7 +1226,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1250,8 +1277,8 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
-    "changedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
+    "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": [
       {
         "segment": "card",
@@ -1300,6 +1327,15 @@
       },
       {
         "segment": "card",
+        "weightClass": "Heavyweight",
+        "titleBout": false,
+        "red": "Gable Steveson",
+        "blue": "Terrance Chatman",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
         "weightClass": "Bantamweight",
         "titleBout": false,
         "red": "Serhiy Sidey",
@@ -1328,7 +1364,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1583,7 +1619,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1688,7 +1724,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1703,8 +1739,13 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-06T21:21:30.035Z",
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
+    "bouts": []
+  },
+  "ufc.com:ufc-fight-night-february-27-2027": {
+    "fetchedAt": "2026-12-08T03:02:11.270Z",
+    "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   }
 }

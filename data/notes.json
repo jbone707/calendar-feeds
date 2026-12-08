@@ -1,12 +1,5 @@
 {
   "notes": {
-    "1ff58a32-3481-47fd-906e-e2bb2cdf92f4@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are rolling at 10-1 and sit first in the NFC West, while the Giants are a respectable 7-3-1 fighting for their own playoff path. Nothing clinches or ends here, but a 49ers win keeps their division lead rock solid and boosts their shot at a high playoff seed, while a loss would be their first real stumble in weeks.",
-      "know": "In the NFL, \"seed\" refers to a team's playoff ranking, which affects whether they host games in the postseason. Watch quarterback Brock Purdy, who has led San Francisco's offense efficiently all year, and Giants rookie quarterback Jaxson Dart, who has been a surprising bright spot for New York this season.",
-      "generatedAt": "2026-12-05T21:22:51.982Z",
-      "factsHash": "56831f00d6d52bc2",
-      "model": "claude-sonnet-5"
-    },
     "b88ae29a-4074-44cc-b564-ca62766316a1@ufc.calendar-feeds.jbone707.github.io": {
       "why": "No fight card has been confirmed yet for this numbered event, so the specific matchups and title implications cannot be verified. Numbered UFC events are typically the promotion's premium shows, often featuring a championship bout, so once announced this card is likely to carry real stakes for a division.",
       "know": "In the UFC, \"numbered\" events like UFC 176 are reserved for flagship shows, usually headlined by a title fight, while \"Fight Night\" cards are smaller and usually title-free. Check back closer to the date for confirmed bouts and what is on the line.",
@@ -15,10 +8,10 @@
       "model": "claude-sonnet-5"
     },
     "cfb4d30c-f808-4595-91b2-81079b4841ea@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Charles Oliveira, a former lightweight champion, defends his symbolic \"BMF\" title against former UFC Featherweight title challenger Diego Lopes, who is making his debut in the lightweight division. In the co-main, former two-division champion Alex Pereira makes his second heavyweight appearance against Sergei Pavlovich, the No. 2-ranked heavyweight contender, and Pereira has said a loss will end his heavyweight run.",
-      "know": "The BMF belt is a fun, unofficial title for an exciting matchup, separate from the real divisional championship. Fighters are numerically ranked within their weight class to show title contention. Pereira previously won titles at light heavyweight and middleweight before jumping up to test himself among much bigger heavyweights, something few champions ever attempt.",
-      "generatedAt": "2026-12-05T21:22:51.982Z",
-      "factsHash": "8c0529c0ed0cd045",
+      "why": "Charles Oliveira is defending his symbolic BMF (baddest motherfucker) title against former UFC Featherweight title challenger Diego Lopes, who is making his debut in the lightweight division for this shot. In the co-main, former middleweight and light heavyweight titleholder Alex Pereira is seeking his first heavyweight MMA win after losing his first heavyweight fight by second round TKO to Ciryl Gane, with a win keeping his push for a heavyweight title shot alive.",
+      "know": "The BMF belt is an unofficial, fan favorite title UFC uses for marquee style matchups rather than a true weight class crown. Rankings run from champion down to number 15 in a division, so a top 3 lightweight like Oliveira is close to a real title shot. Heavyweight is the sport's biggest weight class, where one clean punch can end a fight in seconds.",
+      "generatedAt": "2026-12-08T03:04:27.630Z",
+      "factsHash": "680e2eea7c70ce9a",
       "model": "claude-sonnet-5"
     },
     "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
@@ -29,6 +22,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-06T21:23:31.583Z",
+  "lastWrittenAt": "2026-12-08T03:04:27.630Z",
   "lastError": null
 }

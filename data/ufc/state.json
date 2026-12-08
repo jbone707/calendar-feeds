@@ -576,6 +576,35 @@
       "sequence": 0,
       "createdAt": "2026-11-24T01:00:00.923Z",
       "lastModified": "2026-11-24T01:00:00.923Z"
+    },
+    {
+      "key": "ufc.com:ufc-fight-night-february-27-2027",
+      "uid": "fd5b55ae-e305-4fd0-919e-18a0f56bac93@ufc.calendar-feeds.jbone707.github.io",
+      "sourceId": "ufc-fight-night-february-27-2027",
+      "aliases": [
+        "ufc-fight-night-february-27-2027"
+      ],
+      "title": "UFC Fight Night",
+      "matchHint": "",
+      "localEventDate": "2027-02-27",
+      "startUtc": "2027-02-28T01:00:00.000Z",
+      "extraTimes": [
+        {
+          "label": "Prelims",
+          "utc": "2027-02-27T22:00:00.000Z"
+        }
+      ],
+      "location": "Meta APEX, Las Vegas, NV, United States",
+      "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
+      "provenance": {
+        "startUtc": "UFC.com, the time it labels \"Main card\"",
+        "localEventDate": "date of the start in America/New_York"
+      },
+      "status": "scheduled",
+      "missingStrikes": 0,
+      "sequence": 0,
+      "createdAt": "2026-12-08T03:01:56.162Z",
+      "lastModified": "2026-12-08T03:01:56.162Z"
     }
   ]
 }

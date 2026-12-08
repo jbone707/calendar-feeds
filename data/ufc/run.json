@@ -1,9 +1,9 @@
 {
-  "lastAttemptAt": "2026-12-06T21:21:14.632Z",
-  "lastSuccessAt": "2026-12-06T21:21:14.632Z",
+  "lastAttemptAt": "2026-12-08T03:01:56.001Z",
+  "lastSuccessAt": "2026-12-08T03:01:56.001Z",
   "lastError": null,
   "lastChangeReport": [
-    "Updated UFC Fight Night: Adesanya vs Kopylov."
+    "Added UFC Fight Night."
   ],
   "warnings": [
     "Could not read the bout list for UFC 176 (HTTP 403). Kept what was known."
