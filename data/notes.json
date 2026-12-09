@@ -1,17 +1,17 @@
 {
   "notes": {
     "b88ae29a-4074-44cc-b564-ca62766316a1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "No fight card has been confirmed yet for this numbered event, so the specific matchups and title implications cannot be verified. Numbered UFC events are typically the promotion's premium shows, often featuring a championship bout, so once announced this card is likely to carry real stakes for a division.",
-      "know": "In the UFC, \"numbered\" events like UFC 176 are reserved for flagship shows, usually headlined by a title fight, while \"Fight Night\" cards are smaller and usually title-free. Check back closer to the date for confirmed bouts and what is on the line.",
-      "generatedAt": "2026-12-04T21:33:33.999Z",
+      "why": "Despite the calendar label, this Principality Stadium card is actually boxing's long-delayed heavyweight showdown, not a UFC event. It comes after more than a decade of talks between the two former world champions, Tyson Fury and Anthony Joshua. Deontay Wilder vs Martin Bakole is the chief support bout, pairing another former heavyweight titleholder against a hard-hitting contender.",
+      "know": "Boxing and UFC are separate sports that sometimes share arenas and even promotional involvement, but boxers only punch, with no kicks, clinches, or ground grappling allowed. The former world heavyweight champions will square off in one of the biggest fights in British boxing history, decided by knockout, stoppage, or judges' scorecards.",
+      "generatedAt": "2026-12-09T00:12:24.617Z",
       "factsHash": "e3ac8e31a212bc13",
       "model": "claude-sonnet-5"
     },
     "cfb4d30c-f808-4595-91b2-81079b4841ea@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Charles Oliveira is defending his symbolic BMF (baddest motherfucker) title against former UFC Featherweight title challenger Diego Lopes, who is making his debut in the lightweight division for this shot. In the co-main, former middleweight and light heavyweight titleholder Alex Pereira is seeking his first heavyweight MMA win after losing his first heavyweight fight by second round TKO to Ciryl Gane, with a win keeping his push for a heavyweight title shot alive.",
-      "know": "The BMF belt is an unofficial, fan favorite title UFC uses for marquee style matchups rather than a true weight class crown. Rankings run from champion down to number 15 in a division, so a top 3 lightweight like Oliveira is close to a real title shot. Heavyweight is the sport's biggest weight class, where one clean punch can end a fight in seconds.",
-      "generatedAt": "2026-12-08T03:04:27.630Z",
-      "factsHash": "680e2eea7c70ce9a",
+      "why": "Charles Oliveira defends his ceremonial BMF title against Diego Lopes, who moves up from featherweight after two losses to champion Alexander Volkanovski and hopes a win pushes him toward a real lightweight title shot. In the co-main, former two-division champ Alex Pereira seeks his first heavyweight win over knockout artist Sergei Pavlovich, with a victory putting him back in heavyweight title contention after his debut loss to Ciryl Gane.",
+      "know": "The BMF belt is a fun, non-ranked UFC title created for exciting matchups between top names rather than a true championship. Numbered events like UFC 335 are the promotion's flagship cards, stacked with ranked fighters and bigger stakes than the weekly Fight Night shows, even when, as here, the top of the card isn't a sanctioned title fight.",
+      "generatedAt": "2026-12-09T00:12:24.617Z",
+      "factsHash": "4713ce3cdb2bc7aa",
       "model": "claude-sonnet-5"
     },
     "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
@@ -22,6 +22,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-08T03:04:27.630Z",
+  "lastWrittenAt": "2026-12-09T00:12:24.617Z",
   "lastError": null
 }
