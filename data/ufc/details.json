@@ -1098,7 +1098,7 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-12-09T00:10:08.528Z",
     "bouts": [
       {
@@ -1226,7 +1226,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1277,7 +1277,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": [
       {
@@ -1364,7 +1364,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1619,7 +1619,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1724,8 +1724,8 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
-    "changedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
+    "changedAt": "2026-12-10T04:17:20.723Z",
     "bouts": [
       {
         "segment": "card",
@@ -1735,16 +1735,70 @@
         "blue": "Bo Nickal",
         "redRank": "#6",
         "blueRank": "#14"
+      },
+      {
+        "segment": "card",
+        "weightClass": "Bantamweight",
+        "titleBout": false,
+        "red": "Cody Garbrandt",
+        "blue": "Carlos Vera",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
+        "weightClass": "Heavyweight",
+        "titleBout": false,
+        "red": "Jovan Leka",
+        "blue": "Thomas Petersen",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
+        "weightClass": "Featherweight",
+        "titleBout": false,
+        "red": "Taner Trembley",
+        "blue": "Manolo Zecchini",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
+        "weightClass": "Flyweight",
+        "titleBout": false,
+        "red": "Mitch Raposo",
+        "blue": "Alex Perez",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
+        "weightClass": "Featherweight",
+        "titleBout": false,
+        "red": "Sean King III",
+        "blue": "Ollie Schmid",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "card",
+        "weightClass": "Middleweight",
+        "titleBout": false,
+        "red": "Cezary Oleksiejczuk",
+        "blue": "Ryan Loder",
+        "redRank": null,
+        "blueRank": null
       }
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-27-2027": {
-    "fetchedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-10T04:17:20.723Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   }

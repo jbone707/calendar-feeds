@@ -20,8 +20,15 @@
       "generatedAt": "2026-12-06T21:23:31.583Z",
       "factsHash": "e43dfb4dc9b3858d",
       "model": "claude-sonnet-5"
+    },
+    "85558ae8-2dfc-402b-83c6-589ef159cda7@niners.calendar-feeds.jbone707.github.io": {
+      "why": "The 49ers are 11-1 and sitting first in the NFC West, riding a five-game winning streak, while the Chargers are struggling at 1-11 and have lost three straight. A win keeps San Francisco firmly in control for a playoff spot and strong seeding; a loss would be a surprising blip but, given their big division lead, wouldn't likely cost them a playoff spot this late.",
+      "know": "NFC West is San Francisco's four-team division; winning it guarantees a home playoff game. This is a Thursday Night Football game, a nationally televised showcase the NFL reserves for teams it expects fans to want to watch. Watch QB Brock Purdy, directing the league's hottest team, against Justin Herbert, a talented Chargers QB trying to avoid a fourth straight loss.",
+      "generatedAt": "2026-12-10T04:19:37.074Z",
+      "factsHash": "ef6d30f6787563d4",
+      "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-09T00:12:24.617Z",
+  "lastWrittenAt": "2026-12-10T04:19:37.074Z",
   "lastError": null
 }
