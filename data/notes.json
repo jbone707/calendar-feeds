@@ -1,9 +1,9 @@
 {
   "notes": {
     "b88ae29a-4074-44cc-b564-ca62766316a1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Despite the calendar label, this Principality Stadium card is actually boxing's long-delayed heavyweight showdown, not a UFC event. It comes after more than a decade of talks between the two former world champions, Tyson Fury and Anthony Joshua. Deontay Wilder vs Martin Bakole is the chief support bout, pairing another former heavyweight titleholder against a hard-hitting contender.",
-      "know": "Boxing and UFC are separate sports that sometimes share arenas and even promotional involvement, but boxers only punch, with no kicks, clinches, or ground grappling allowed. The former world heavyweight champions will square off in one of the biggest fights in British boxing history, decided by knockout, stoppage, or judges' scorecards.",
-      "generatedAt": "2026-12-09T00:12:24.617Z",
+      "why": "As of now, no official matchups for this specific UFC 176 card have been confirmed in available fight coverage, so we cannot say which titles or storylines are on the line yet. Numbered UFC events are usually reserved for the promotion's biggest cards, often built around a championship fight.",
+      "know": "A \"numbered\" event (like UFC 176) is distinct from a regular \"Fight Night,\" typically featuring title fights and top-ranked stars. A title fight decides who holds the championship belt, while ranked non-title bouts shift contenders' positions toward a future title shot.",
+      "generatedAt": "2026-12-11T06:42:11.834Z",
       "factsHash": "e3ac8e31a212bc13",
       "model": "claude-sonnet-5"
     },
@@ -15,9 +15,9 @@
       "model": "claude-sonnet-5"
     },
     "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 10-1 and lead the NFC West; the Rams are 7-4 and sit second, riding a hot streak. San Francisco already won the first meeting, so this rematch helps decide who wins the division and gets the tiebreaker edge for the playoffs. It is not a must-win yet since the 49ers have a comfortable division lead, but a loss would let the Rams close the gap fast.",
-      "know": "A division game means these teams play twice a season, and that season series can break a tie for playoff seeding later. Watch 49ers tight end George Kittle, a top target in the passing game, and Rams pass rusher Myles Garrett, who is dealing with a hamstring injury but expected to play and pressure the quarterback.",
-      "generatedAt": "2026-12-06T21:23:31.583Z",
+      "why": "The 49ers are 11-1 and sit first in the NFC West, riding a five-game winning streak, while the Rams are 7-5 and trying to stay in the race after losing their last game. A 49ers win keeps their big division cushion and bolsters a shot at a top playoff seed; a loss would let the Rams close the gap. Nothing clinches or ends a season here, but it shapes playoff seeding.",
+      "know": "NFC West is one of the NFL's divisions; winning it guarantees a playoff spot, so division games carry extra weight. Watch QB Brock Purdy, an MVP-caliber passer with the league's best completion rate and passer rating this year. Also watch receiver Deebo Samuel, working back from a shoulder issue, and running back Christian McCaffrey, who returned to practice this week after injury concerns.",
+      "generatedAt": "2026-12-11T06:42:11.834Z",
       "factsHash": "e43dfb4dc9b3858d",
       "model": "claude-sonnet-5"
     },
@@ -29,6 +29,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-10T04:19:37.074Z",
+  "lastWrittenAt": "2026-12-11T06:42:11.834Z",
   "lastError": null
 }
