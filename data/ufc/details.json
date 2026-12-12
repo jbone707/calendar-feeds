@@ -1098,8 +1098,8 @@
     ]
   },
   "numbered:335": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
-    "changedAt": "2026-12-09T00:10:08.528Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
+    "changedAt": "2026-12-12T06:36:33.504Z",
     "bouts": [
       {
         "segment": "main",
@@ -1107,7 +1107,7 @@
         "titleBout": false,
         "red": "Charles Oliveira",
         "blue": "Diego Lopes",
-        "redRank": "C",
+        "redRank": "#3",
         "blueRank": null
       },
       {
@@ -1175,7 +1175,7 @@
       },
       {
         "segment": "prelims",
-        "weightClass": "Light Heavyweight",
+        "weightClass": "Catchweight",
         "titleBout": false,
         "red": "Quentin Pasley",
         "blue": "Junior Tafa",
@@ -1226,7 +1226,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1277,7 +1277,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": [
       {
@@ -1364,7 +1364,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-11-24T23:04:53.443Z",
     "bouts": [
       {
@@ -1619,7 +1619,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1724,7 +1724,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-12-10T04:17:20.723Z",
     "bouts": [
       {
@@ -1793,12 +1793,12 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-27-2027": {
-    "fetchedAt": "2026-12-11T06:39:55.943Z",
+    "fetchedAt": "2026-12-12T06:36:33.504Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   }

@@ -1,11 +1,9 @@
 {
-  "lastAttemptAt": "2026-12-11T06:39:40.662Z",
-  "lastSuccessAt": "2026-12-11T06:39:40.662Z",
+  "lastAttemptAt": "2026-12-12T06:36:33.279Z",
+  "lastSuccessAt": "2026-12-12T06:36:33.279Z",
   "lastError": null,
   "lastChangeReport": [
     "Added UFC Fight Night."
   ],
-  "warnings": [
-    "Could not read the bout list for UFC 176 (HTTP 403). Kept what was known."
-  ]
+  "warnings": []
 }

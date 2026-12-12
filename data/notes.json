@@ -1,17 +1,10 @@
 {
   "notes": {
-    "b88ae29a-4074-44cc-b564-ca62766316a1@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "As of now, no official matchups for this specific UFC 176 card have been confirmed in available fight coverage, so we cannot say which titles or storylines are on the line yet. Numbered UFC events are usually reserved for the promotion's biggest cards, often built around a championship fight.",
-      "know": "A \"numbered\" event (like UFC 176) is distinct from a regular \"Fight Night,\" typically featuring title fights and top-ranked stars. A title fight decides who holds the championship belt, while ranked non-title bouts shift contenders' positions toward a future title shot.",
-      "generatedAt": "2026-12-11T06:42:11.834Z",
-      "factsHash": "e3ac8e31a212bc13",
-      "model": "claude-sonnet-5"
-    },
     "cfb4d30c-f808-4595-91b2-81079b4841ea@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Charles Oliveira defends his ceremonial BMF title against Diego Lopes, who moves up from featherweight after two losses to champion Alexander Volkanovski and hopes a win pushes him toward a real lightweight title shot. In the co-main, former two-division champ Alex Pereira seeks his first heavyweight win over knockout artist Sergei Pavlovich, with a victory putting him back in heavyweight title contention after his debut loss to Ciryl Gane.",
-      "know": "The BMF belt is a fun, non-ranked UFC title created for exciting matchups between top names rather than a true championship. Numbered events like UFC 335 are the promotion's flagship cards, stacked with ranked fighters and bigger stakes than the weekly Fight Night shows, even when, as here, the top of the card isn't a sanctioned title fight.",
-      "generatedAt": "2026-12-09T00:12:24.617Z",
-      "factsHash": "4713ce3cdb2bc7aa",
+      "why": "Charles Oliveira puts his symbolic \"BMF\" (baddest motherfucker) title on the line against Diego Lopes, who makes his lightweight debut after two losses against Alexander Volkanovski at featherweight. In the co-main, former two-weight UFC champion Alex Pereira will look to rebound from his unsuccessful heavyweight debut against power puncher Sergei Pavlovich, and the winner is widely expected to challenge for the undisputed heavyweight title next.",
+      "know": "The BMF belt is a symbolic \"BMF\" (baddest motherfucker) title, a fan-favorite honor separate from real divisional belts. Oliveira is a former UFC Lightweight Champion, while Pereira is a former two-weight UFC champion now trying heavyweight. Pavlovich enters Las Vegas riding a three-fight winning streak that has propelled him back toward heavyweight title contention.",
+      "generatedAt": "2026-12-12T06:38:34.376Z",
+      "factsHash": "a917428b59f46660",
       "model": "claude-sonnet-5"
     },
     "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
@@ -29,6 +22,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-11T06:42:11.834Z",
+  "lastWrittenAt": "2026-12-12T06:38:34.376Z",
   "lastError": null
 }
