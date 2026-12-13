@@ -8,9 +8,9 @@
       "model": "claude-sonnet-5"
     },
     "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 11-1 and sit first in the NFC West, riding a five-game winning streak, while the Rams are 7-5 and trying to stay in the race after losing their last game. A 49ers win keeps their big division cushion and bolsters a shot at a top playoff seed; a loss would let the Rams close the gap. Nothing clinches or ends a season here, but it shapes playoff seeding.",
-      "know": "NFC West is one of the NFL's divisions; winning it guarantees a playoff spot, so division games carry extra weight. Watch QB Brock Purdy, an MVP-caliber passer with the league's best completion rate and passer rating this year. Also watch receiver Deebo Samuel, working back from a shoulder issue, and running back Christian McCaffrey, who returned to practice this week after injury concerns.",
-      "generatedAt": "2026-12-11T06:42:11.834Z",
+      "why": "The 49ers are 11-1 and lead the NFC West, hosting a 7-5 Rams team that's in second place after a recent loss. A win would let San Francisco clinch a playoff spot and tighten its grip on the division title, since beating a direct rival twice a year matters extra in these standings.",
+      "know": "This is a division game, meaning it counts double toward who wins the NFC West, a title that guarantees a playoff berth. Watch for WR Deebo Samuel, back from injury and a longtime Rams nemesis, and Rams pass rusher Myles Garrett, questionable but able to disrupt San Francisco's offense if healthy.",
+      "generatedAt": "2026-12-13T05:17:57.596Z",
       "factsHash": "e43dfb4dc9b3858d",
       "model": "claude-sonnet-5"
     },
@@ -22,6 +22,6 @@
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-12T06:38:34.376Z",
+  "lastWrittenAt": "2026-12-13T05:17:57.596Z",
   "lastError": null
 }
