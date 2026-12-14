@@ -1,27 +1,13 @@
 {
   "notes": {
-    "cfb4d30c-f808-4595-91b2-81079b4841ea@ufc.calendar-feeds.jbone707.github.io": {
-      "why": "Charles Oliveira puts his symbolic \"BMF\" (baddest motherfucker) title on the line against Diego Lopes, who makes his lightweight debut after two losses against Alexander Volkanovski at featherweight. In the co-main, former two-weight UFC champion Alex Pereira will look to rebound from his unsuccessful heavyweight debut against power puncher Sergei Pavlovich, and the winner is widely expected to challenge for the undisputed heavyweight title next.",
-      "know": "The BMF belt is a symbolic \"BMF\" (baddest motherfucker) title, a fan-favorite honor separate from real divisional belts. Oliveira is a former UFC Lightweight Champion, while Pereira is a former two-weight UFC champion now trying heavyweight. Pavlovich enters Las Vegas riding a three-fight winning streak that has propelled him back toward heavyweight title contention.",
-      "generatedAt": "2026-12-12T06:38:34.376Z",
-      "factsHash": "a917428b59f46660",
-      "model": "claude-sonnet-5"
-    },
-    "6db52b82-53f5-44fb-97a8-9822191cea27@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 11-1 and lead the NFC West, hosting a 7-5 Rams team that's in second place after a recent loss. A win would let San Francisco clinch a playoff spot and tighten its grip on the division title, since beating a direct rival twice a year matters extra in these standings.",
-      "know": "This is a division game, meaning it counts double toward who wins the NFC West, a title that guarantees a playoff berth. Watch for WR Deebo Samuel, back from injury and a longtime Rams nemesis, and Rams pass rusher Myles Garrett, questionable but able to disrupt San Francisco's offense if healthy.",
-      "generatedAt": "2026-12-13T05:17:57.596Z",
-      "factsHash": "e43dfb4dc9b3858d",
-      "model": "claude-sonnet-5"
-    },
     "85558ae8-2dfc-402b-83c6-589ef159cda7@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 11-1 and sitting first in the NFC West, riding a five-game winning streak, while the Chargers are struggling at 1-11 and have lost three straight. A win keeps San Francisco firmly in control for a playoff spot and strong seeding; a loss would be a surprising blip but, given their big division lead, wouldn't likely cost them a playoff spot this late.",
-      "know": "NFC West is San Francisco's four-team division; winning it guarantees a home playoff game. This is a Thursday Night Football game, a nationally televised showcase the NFL reserves for teams it expects fans to want to watch. Watch QB Brock Purdy, directing the league's hottest team, against Justin Herbert, a talented Chargers QB trying to avoid a fourth straight loss.",
-      "generatedAt": "2026-12-10T04:19:37.074Z",
+      "why": "The 49ers are 12-1 and lead the NFC West (their four-team division) by a wide margin, riding a six-game win streak after beating the Rams. The Chargers are 1-11, among the league's weakest teams, and just fired their offensive coordinator. A win keeps San Francisco rolling toward a top playoff seed; a loss would be a surprise, but their postseason spot already looks secure given how far ahead they are.",
+      "know": "The NFC West is one of the NFL's eight divisions; winning it gives a team an easier playoff path. A \"win streak\" shows recent form, and a prime-time game is simply one placed in a marquee national TV slot, like this Thursday night matchup. Watch running back Christian McCaffrey, San Francisco's do-it-all weapon who both runs and catches passes, and tight end George Kittle, a reliable top target in the passing game.",
+      "generatedAt": "2026-12-14T04:29:00.535Z",
       "factsHash": "ef6d30f6787563d4",
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-13T05:17:57.596Z",
+  "lastWrittenAt": "2026-12-14T04:29:00.535Z",
   "lastError": null
 }
