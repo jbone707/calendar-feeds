@@ -1226,7 +1226,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-11-24T01:00:15.993Z",
     "bouts": [
       {
@@ -1277,7 +1277,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": [
       {
@@ -1364,11 +1364,11 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
-    "changedAt": "2026-11-24T23:04:53.443Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
+    "changedAt": "2026-12-15T10:52:42.257Z",
     "bouts": [
       {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Featherweight",
         "titleBout": false,
         "red": "Yair Rodriguez",
@@ -1377,7 +1377,7 @@
         "blueRank": "#10"
       },
       {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Welterweight",
         "titleBout": false,
         "red": "Daniel Rodriguez",
@@ -1386,7 +1386,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Welterweight",
         "titleBout": false,
         "red": "Geoff Neal",
@@ -1395,7 +1395,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Welterweight",
         "titleBout": false,
         "red": "Chidi Njokuani",
@@ -1404,43 +1404,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
-        "weightClass": "Heavyweight",
-        "titleBout": false,
-        "red": "Ryan Spann",
-        "blue": "Louie Sutherland",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "card",
-        "weightClass": "Heavyweight",
-        "titleBout": false,
-        "red": "Kennedy Nzechukwu",
-        "blue": "Elisha Ellison",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "card",
-        "weightClass": "Middleweight",
-        "titleBout": false,
-        "red": "Gilbert Urbina",
-        "blue": "Robert Valentin",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "card",
-        "weightClass": "Flyweight",
-        "titleBout": false,
-        "red": "Alden Coria",
-        "blue": "Michael Aljarouj",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Lightweight",
         "titleBout": false,
         "red": "Diego Ferreira",
@@ -1449,7 +1413,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "main",
         "weightClass": "Lightweight",
         "titleBout": false,
         "red": "Magomed Zaynukov",
@@ -1458,7 +1422,43 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "prelims",
+        "weightClass": "Heavyweight",
+        "titleBout": false,
+        "red": "Ryan Spann",
+        "blue": "Louie Sutherland",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "prelims",
+        "weightClass": "Heavyweight",
+        "titleBout": false,
+        "red": "Kennedy Nzechukwu",
+        "blue": "Elisha Ellison",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "prelims",
+        "weightClass": "Middleweight",
+        "titleBout": false,
+        "red": "Gilbert Urbina",
+        "blue": "Robert Valentin",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "prelims",
+        "weightClass": "Flyweight",
+        "titleBout": false,
+        "red": "Alden Coria",
+        "blue": "Michael Aljarouj",
+        "redRank": null,
+        "blueRank": null
+      },
+      {
+        "segment": "prelims",
         "weightClass": "Bantamweight",
         "titleBout": false,
         "red": "John Garza",
@@ -1467,7 +1467,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "prelims",
         "weightClass": "Heavyweight",
         "titleBout": false,
         "red": "Steven Asplund",
@@ -1476,7 +1476,7 @@
         "blueRank": null
       },
       {
-        "segment": "card",
+        "segment": "prelims",
         "weightClass": "Women's Strawweight",
         "titleBout": false,
         "red": "Sam Hughes",
@@ -1619,7 +1619,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-11-25T22:37:11.769Z",
     "bouts": [
       {
@@ -1724,7 +1724,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-12-10T04:17:20.723Z",
     "bouts": [
       {
@@ -1793,7 +1793,7 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-12-14T04:26:59.584Z",
     "bouts": [
       {
@@ -1817,12 +1817,12 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-27-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   },
   "ufc.com:ufc-fight-night-march-06-2027": {
-    "fetchedAt": "2026-12-14T04:26:59.584Z",
+    "fetchedAt": "2026-12-15T10:52:42.257Z",
     "changedAt": "2026-12-14T04:26:59.584Z",
     "bouts": []
   }
