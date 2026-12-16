@@ -555,8 +555,8 @@
       "aliases": [
         "ufc-337"
       ],
-      "title": "UFC 337: Strickland vs Imavov",
-      "matchHint": "Strickland vs Imavov",
+      "title": "UFC 337: Strickland vs Imavov 2",
+      "matchHint": "Strickland vs Imavov 2",
       "localEventDate": "2027-02-20",
       "startUtc": "2027-02-21T01:00:00.000Z",
       "extraTimes": [
@@ -573,9 +573,9 @@
       },
       "status": "scheduled",
       "missingStrikes": 0,
-      "sequence": 1,
+      "sequence": 2,
       "createdAt": "2026-11-24T01:00:00.923Z",
-      "lastModified": "2026-12-14T04:26:59.564Z"
+      "lastModified": "2026-12-16T21:49:33.026Z"
     },
     {
       "key": "ufc.com:ufc-fight-night-february-27-2027",
