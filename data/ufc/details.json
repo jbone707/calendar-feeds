@@ -1226,7 +1226,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1304,8 +1304,8 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
-    "changedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
+    "changedAt": "2026-12-17T18:29:47.649Z",
     "bouts": [
       {
         "segment": "card",
@@ -1324,6 +1324,15 @@
         "blue": "Michael Morales",
         "redRank": "#2",
         "blueRank": "#3"
+      },
+      {
+        "segment": "card",
+        "weightClass": "Heavyweight",
+        "titleBout": false,
+        "red": "Gable Steveson",
+        "blue": "Terrance Chatman",
+        "redRank": null,
+        "blueRank": null
       },
       {
         "segment": "card",
@@ -1382,7 +1391,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1637,7 +1646,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1751,7 +1760,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1829,8 +1838,8 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
-    "changedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
+    "changedAt": "2026-12-17T18:29:47.649Z",
     "bouts": [
       {
         "segment": "card",
@@ -1858,15 +1867,6 @@
         "blue": "Gregory Rodrigues",
         "redRank": "#5",
         "blueRank": "#7"
-      },
-      {
-        "segment": "card",
-        "weightClass": "Heavyweight",
-        "titleBout": false,
-        "red": "Anthony Wint",
-        "blue": "Allen Frye Jr.",
-        "redRank": null,
-        "blueRank": null
       },
       {
         "segment": "card",
@@ -1934,12 +1934,12 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-27-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   },
   "ufc.com:ufc-fight-night-march-06-2027": {
-    "fetchedAt": "2026-12-16T21:49:33.057Z",
+    "fetchedAt": "2026-12-17T18:29:47.649Z",
     "changedAt": "2026-12-14T04:26:59.584Z",
     "bouts": []
   }
