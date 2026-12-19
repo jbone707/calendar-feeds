@@ -2,39 +2,6 @@
   "version": 1,
   "events": [
     {
-      "key": "numbered:331",
-      "uid": "80045f00-74bf-4504-b24a-02979ff32d0b@ufc.calendar-feeds.jbone707.github.io",
-      "sourceId": "cryptocom-ufc-331",
-      "aliases": [
-        "cryptocom-ufc-331"
-      ],
-      "title": "UFC 331: Van vs Pantoja 2",
-      "matchHint": "Van vs Pantoja 2",
-      "localEventDate": "2026-09-19",
-      "startUtc": "2026-09-20T01:00:00.000Z",
-      "extraTimes": [
-        {
-          "label": "Prelims",
-          "utc": "2026-09-19T23:00:00.000Z"
-        },
-        {
-          "label": "Early prelims",
-          "utc": "2026-09-19T21:30:00.000Z"
-        }
-      ],
-      "location": "Crypto.com Arena, Los Angeles, CA, United States",
-      "url": "https://www.ufc.com/event/cryptocom-ufc-331",
-      "provenance": {
-        "startUtc": "UFC.com, the time it labels \"Main card\"",
-        "localEventDate": "date of the start in America/New_York"
-      },
-      "status": "completed",
-      "missingStrikes": 0,
-      "sequence": 0,
-      "createdAt": "2026-09-20T06:04:51.207Z",
-      "lastModified": "2026-09-20T06:04:51.207Z"
-    },
-    {
       "key": "ufc.com:ufc-fight-night-september-26-2026",
       "uid": "75b7b5e8-6b02-4eee-a2ca-0ce91d9bc037@ufc.calendar-feeds.jbone707.github.io",
       "sourceId": "ufc-fight-night-september-26-2026",
