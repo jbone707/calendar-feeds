@@ -1,5 +1,13 @@
 {
-  "notes": {},
-  "lastWrittenAt": "2026-12-16T21:51:34.236Z",
+  "notes": {
+    "fb474df8-10f0-4c14-8d0a-9236bc74ff6e@niners.calendar-feeds.jbone707.github.io": {
+      "why": "The 49ers are 13-1 and have already clinched the NFC West and a playoff spot, so this game will not decide their season. It still matters because a win keeps them on track for the NFC's No. 1 seed, which brings home playoff games. The Chiefs are 9-4 and fighting to secure a postseason spot of their own, so this is a real test against a quality opponent.",
+      "know": "The \"No. 1 seed\" is the top playoff ranking, giving a team home games throughout the postseason instead of traveling. Watch 49ers quarterback Brock Purdy, who is having an MVP-caliber season, and Chiefs quarterback Patrick Mahomes, famed for leading comebacks in tight games.",
+      "generatedAt": "2026-12-20T17:52:26.964Z",
+      "factsHash": "e70ffde40c065132",
+      "model": "claude-sonnet-5"
+    }
+  },
+  "lastWrittenAt": "2026-12-20T17:52:26.964Z",
   "lastError": null
 }

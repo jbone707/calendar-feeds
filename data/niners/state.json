@@ -2,33 +2,6 @@
   "version": 1,
   "events": [
     {
-      "key": "niners:5bc68c8d-977b-41fd-9b49-f91f3e8647c9",
-      "uid": "4f82aad4-cac1-4072-bf67-4246556a5573@niners.calendar-feeds.jbone707.github.io",
-      "sourceId": "2026-season-vs-miami-dolphins",
-      "aliases": [
-        "5bc68c8d-977b-41fd-9b49-f91f3e8647c9",
-        "4f4fc63f-a5c2-49df-a607-4d40ac7229e2",
-        "c26ff3b2-1400-4c99-aba0-50a084e487db",
-        "2026-season-vs-miami-dolphins"
-      ],
-      "title": "49ers vs Dolphins",
-      "matchHint": "Miami Dolphins at San Francisco 49ers",
-      "localEventDate": "2026-09-20",
-      "startUtc": "2026-09-20T20:25:00.000Z",
-      "extraTimes": [],
-      "location": "Levi's® Stadium, Santa Clara",
-      "url": "https://www.49ers.com/schedule/",
-      "provenance": {
-        "startUtc": "49ers.com, the time it labels \"Kickoff\"",
-        "localEventDate": "date of the start in America/Los_Angeles"
-      },
-      "status": "completed",
-      "missingStrikes": 0,
-      "sequence": 0,
-      "createdAt": "2026-09-21T01:31:26.542Z",
-      "lastModified": "2026-09-21T01:31:26.542Z"
-    },
-    {
       "key": "niners:ffc6f0b4-6038-4e41-a786-d798ca76c110",
       "uid": "f75c84e0-aaf1-4262-9d61-ca4b6f1e672a@niners.calendar-feeds.jbone707.github.io",
       "sourceId": "2026-season-vs-arizona-cardinals",
