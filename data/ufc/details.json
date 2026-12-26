@@ -1,118 +1,4 @@
 {
-  "ufc.com:ufc-fight-night-september-26-2026": {
-    "fetchedAt": "2026-09-26T17:15:50.348Z",
-    "changedAt": "2026-09-25T17:59:08.985Z",
-    "bouts": [
-      {
-        "segment": "main",
-        "weightClass": "Bantamweight",
-        "titleBout": false,
-        "red": "Raul Rosas Jr.",
-        "blue": "Raoni Barcelos",
-        "redRank": "#12",
-        "blueRank": "#13"
-      },
-      {
-        "segment": "main",
-        "weightClass": "Women's Bantamweight",
-        "titleBout": false,
-        "red": "Norma Dumont",
-        "blue": "Ailin Perez",
-        "redRank": "#4",
-        "blueRank": "#5"
-      },
-      {
-        "segment": "main",
-        "weightClass": "Light Heavyweight",
-        "titleBout": false,
-        "red": "Luis Hernandez",
-        "blue": "Sedriques Dumas",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "main",
-        "weightClass": "Bantamweight",
-        "titleBout": false,
-        "red": "Mahammadali Osmanli",
-        "blue": "Ilimbek Akylbek",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "main",
-        "weightClass": "Women's Strawweight",
-        "titleBout": false,
-        "red": "Melissa Amaya",
-        "blue": "Tina Black",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Bantamweight",
-        "titleBout": false,
-        "red": "Brady Hiestand",
-        "blue": "Rinya Nakamura",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Middleweight",
-        "titleBout": false,
-        "red": "Rodolfo Vieira",
-        "blue": "Robert Bryczek",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Light Heavyweight",
-        "titleBout": false,
-        "red": "Rodolfo Bellato",
-        "blue": "Christian Edwards",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Lightweight",
-        "titleBout": false,
-        "red": "Elves Brener",
-        "blue": "Josiah Harrell",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Bantamweight",
-        "titleBout": false,
-        "red": "Montel Jackson",
-        "blue": "Ricky Simon",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Bantamweight",
-        "titleBout": false,
-        "red": "John Castaneda",
-        "blue": "Alatengheili",
-        "redRank": null,
-        "blueRank": null
-      },
-      {
-        "segment": "prelims",
-        "weightClass": "Women's Strawweight",
-        "titleBout": false,
-        "red": "Vanessa Demopoulos",
-        "blue": "Yazmin Jauregui",
-        "redRank": null,
-        "blueRank": null
-      }
-    ]
-  },
   "numbered:332": {
     "fetchedAt": "2026-10-03T17:25:25.532Z",
     "changedAt": "2026-10-01T18:56:01.012Z",
@@ -1226,7 +1112,7 @@
     "bouts": []
   },
   "ufc.com:ufc-fight-night-february-06-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1304,7 +1190,7 @@
     ]
   },
   "numbered:336": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-17T18:29:47.649Z",
     "bouts": [
       {
@@ -1391,7 +1277,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-16-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1646,7 +1532,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-january-23-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1760,7 +1646,7 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-13-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-16T21:49:33.057Z",
     "bouts": [
       {
@@ -1838,7 +1724,7 @@
     ]
   },
   "numbered:337": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-19T17:41:34.762Z",
     "bouts": [
       {
@@ -1943,12 +1829,12 @@
     ]
   },
   "ufc.com:ufc-fight-night-february-27-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-08T03:02:11.270Z",
     "bouts": []
   },
   "ufc.com:ufc-fight-night-march-06-2027": {
-    "fetchedAt": "2026-12-25T19:21:59.296Z",
+    "fetchedAt": "2026-12-26T18:11:25.032Z",
     "changedAt": "2026-12-14T04:26:59.584Z",
     "bouts": []
   }

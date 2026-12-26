@@ -2,35 +2,6 @@
   "version": 1,
   "events": [
     {
-      "key": "ufc.com:ufc-fight-night-september-26-2026",
-      "uid": "75b7b5e8-6b02-4eee-a2ca-0ce91d9bc037@ufc.calendar-feeds.jbone707.github.io",
-      "sourceId": "ufc-fight-night-september-26-2026",
-      "aliases": [
-        "ufc-fight-night-september-26-2026"
-      ],
-      "title": "UFC Fight Night: Rosas Jr. vs Barcelos",
-      "matchHint": "Rosas Jr. vs Barcelos",
-      "localEventDate": "2026-09-26",
-      "startUtc": "2026-09-27T00:00:00.000Z",
-      "extraTimes": [
-        {
-          "label": "Prelims",
-          "utc": "2026-09-26T21:00:00.000Z"
-        }
-      ],
-      "location": "Meta APEX, Las Vegas, NV, United States",
-      "url": "https://www.ufc.com/event/ufc-fight-night-september-26-2026",
-      "provenance": {
-        "startUtc": "UFC.com, the time it labels \"Main card\"",
-        "localEventDate": "date of the start in America/New_York"
-      },
-      "status": "completed",
-      "missingStrikes": 0,
-      "sequence": 0,
-      "createdAt": "2026-09-20T06:04:51.207Z",
-      "lastModified": "2026-09-20T06:04:51.207Z"
-    },
-    {
       "key": "numbered:332",
       "uid": "1d50a2bd-0890-4b61-9474-b92435185adb@ufc.calendar-feeds.jbone707.github.io",
       "sourceId": "ufc-332",
