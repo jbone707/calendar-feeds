@@ -1,13 +1,20 @@
 {
   "notes": {
     "fb474df8-10f0-4c14-8d0a-9236bc74ff6e@niners.calendar-feeds.jbone707.github.io": {
-      "why": "The 49ers are 13-1 and have already clinched the NFC West title and a playoff berth, so this game is mainly about grabbing a higher playoff seed and home field advantage, not survival. The Chiefs sit at 9-5 and are chasing a wild card spot, so a win keeps their playoff push alive while a loss makes things tougher for them.",
-      "know": "\"Seeding\" means how teams are ranked for the playoff bracket; a higher seed can mean hosting games instead of traveling. A \"wild card\" is a playoff spot given to a strong team that did not win its own division. Watch Chiefs QB Patrick Mahomes, a proven big-game playmaker, and 49ers QB Brock Purdy, who has led San Francisco's division-clinching run this year.",
-      "generatedAt": "2026-12-26T18:13:25.895Z",
+      "why": "The 49ers are 13-1 and 1st in the NFC West, and they already clinched a playoff berth and won the NFC West title with a Week 14 win over the Rams, so today is about seeding, not survival. The Chiefs are 9-5 and still trending toward a playoff spot, but risk falling into a lower seed after consecutive losses, making this close to a must-win for Kansas City.",
+      "know": "\"Clinching\" means a team has locked up a division title or playoff spot and can no longer be caught. A team's \"seed\" is its playoff ranking, with higher seeds earning home games. Watch 49ers QB Brock Purdy try to protect that elite record, and Chiefs QB Patrick Mahomes, the team's star quarterback and franchise icon, as Kansas City seeks to make the playoffs after a one-year absence.",
+      "generatedAt": "2026-12-27T18:32:10.805Z",
       "factsHash": "e70ffde40c065132",
+      "model": "claude-sonnet-5"
+    },
+    "226d929c-2d77-43ca-9360-62d6fafb6283@niners.calendar-feeds.jbone707.github.io": {
+      "why": "The 49ers are 13-1, already NFC West champs and locked into the playoffs. This game is about securing the NFC's No. 1 seed, which means a bye (a week off) and home games throughout the playoffs. The Eagles are 4-10 and already eliminated, so for them it is just pride, not stakes.",
+      "know": "A \"bye\" lets the top seed skip the first playoff round, a huge edge. Watch QB Brock Purdy, who leads an offense that has carried San Francisco's seven-game win streak. Philadelphia is banged up, with injuries to stars like Saquon Barkley affecting their lineup.",
+      "generatedAt": "2026-12-27T18:32:10.805Z",
+      "factsHash": "64ec6d31b50a28aa",
       "model": "claude-sonnet-5"
     }
   },
-  "lastWrittenAt": "2026-12-26T18:13:25.895Z",
+  "lastWrittenAt": "2026-12-27T18:32:10.805Z",
   "lastError": null
 }

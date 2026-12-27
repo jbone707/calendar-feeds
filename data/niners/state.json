@@ -2,33 +2,6 @@
   "version": 1,
   "events": [
     {
-      "key": "niners:ffc6f0b4-6038-4e41-a786-d798ca76c110",
-      "uid": "f75c84e0-aaf1-4262-9d61-ca4b6f1e672a@niners.calendar-feeds.jbone707.github.io",
-      "sourceId": "2026-season-vs-arizona-cardinals",
-      "aliases": [
-        "ffc6f0b4-6038-4e41-a786-d798ca76c110",
-        "917f381e-bec6-468a-b58e-57104b616b1d",
-        "21cd4edf-9df9-4656-ba7b-18e08d18abe3",
-        "2026-season-vs-arizona-cardinals"
-      ],
-      "title": "49ers vs Cardinals",
-      "matchHint": "Arizona Cardinals at San Francisco 49ers",
-      "localEventDate": "2026-09-27",
-      "startUtc": "2026-09-27T20:05:00.000Z",
-      "extraTimes": [],
-      "location": "Levi's® Stadium, Santa Clara",
-      "url": "https://www.49ers.com/schedule/",
-      "provenance": {
-        "startUtc": "49ers.com, the time it labels \"Kickoff\"",
-        "localEventDate": "date of the start in America/Los_Angeles"
-      },
-      "status": "completed",
-      "missingStrikes": 0,
-      "sequence": 0,
-      "createdAt": "2026-09-21T01:31:26.542Z",
-      "lastModified": "2026-09-21T01:31:26.542Z"
-    },
-    {
       "key": "niners:eeb4f2bf-19b7-46e7-8c77-9676f8bff5ef",
       "uid": "65476e3e-e4f9-4fb3-a5c0-3b852455ccfa@niners.calendar-feeds.jbone707.github.io",
       "sourceId": "2026-season-vs-denver-broncos",
