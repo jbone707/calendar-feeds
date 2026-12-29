@@ -522,8 +522,8 @@
       "aliases": [
         "ufc-fight-night-february-27-2027"
       ],
-      "title": "UFC Fight Night",
-      "matchHint": "",
+      "title": "UFC Fight Night: Fiziev vs Ribovics",
+      "matchHint": "Fiziev vs Ribovics",
       "localEventDate": "2027-02-27",
       "startUtc": "2027-02-28T01:00:00.000Z",
       "extraTimes": [
@@ -540,9 +540,9 @@
       },
       "status": "scheduled",
       "missingStrikes": 0,
-      "sequence": 0,
+      "sequence": 1,
       "createdAt": "2026-12-08T03:01:56.162Z",
-      "lastModified": "2026-12-08T03:01:56.162Z"
+      "lastModified": "2026-12-29T20:51:10.123Z"
     },
     {
       "key": "ufc.com:ufc-fight-night-march-06-2027",
