@@ -2,39 +2,6 @@
   "version": 1,
   "events": [
     {
-      "key": "numbered:332",
-      "uid": "1d50a2bd-0890-4b61-9474-b92435185adb@ufc.calendar-feeds.jbone707.github.io",
-      "sourceId": "ufc-332",
-      "aliases": [
-        "ufc-332"
-      ],
-      "title": "UFC 332: Silva vs Wang",
-      "matchHint": "Silva vs Wang",
-      "localEventDate": "2026-10-03",
-      "startUtc": "2026-10-04T00:00:00.000Z",
-      "extraTimes": [
-        {
-          "label": "Prelims",
-          "utc": "2026-10-03T22:00:00.000Z"
-        },
-        {
-          "label": "Early prelims",
-          "utc": "2026-10-03T20:00:00.000Z"
-        }
-      ],
-      "location": "Delta Center, Salt Lake City, UT, United States",
-      "url": "https://www.ufc.com/event/ufc-332",
-      "provenance": {
-        "startUtc": "UFC.com, the time it labels \"Main card\"",
-        "localEventDate": "date of the start in America/New_York"
-      },
-      "status": "completed",
-      "missingStrikes": 0,
-      "sequence": 0,
-      "createdAt": "2026-09-20T06:04:51.207Z",
-      "lastModified": "2026-09-20T06:04:51.207Z"
-    },
-    {
       "key": "ufc.com:ufc-fight-night-october-10-2026",
       "uid": "ab41077e-e70a-4d09-8c09-b56ecfd59743@ufc.calendar-feeds.jbone707.github.io",
       "sourceId": "ufc-fight-night-october-10-2026",
